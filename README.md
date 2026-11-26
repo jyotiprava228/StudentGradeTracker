@@ -1,4 +1,4 @@
-# CodeAlpha_StudentGradeTracker
+# StudentGradeTracker
 
 ## Project Overview
 Student Grade Tracker is a Java-based console application developed as part of the CodeAlpha Java Programming Internship.
